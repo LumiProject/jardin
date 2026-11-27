@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔥</text></svg>">
+    <title>Dark Souls | Drehmal: Apotheosis</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="theme-darksouls">
+
+    <!-- Navegación -->
+    <nav class="subpage-nav">
+        <a href="index.html" class="nav-back">
+            <i class="ph-bold ph-arrow-left"></i>
+            <span>Volver al Inicio</span>
+        </a>
+        <div class="nav-links">
+            <a href="#descargas">Descargas</a>
+            <a href="#lore">Crónicas de Drehmal</a>
+            <a href="#mecanicas">Combate & Magia</a>
+            <a href="cobblemon.html" class="switch-world-btn">Ir a Jardín Pokémon <i class="ph-bold ph-swap"></i></a>
+        </div>
+    </nav>
+
+    <!-- Hero Banner -->
+    <header class="hero-subpage" style="background-image: url('https://media.forgecdn.net/attachments/295/47/instance.jpg');">
+        <div class="hero-overlay-souls"></div>
+        <div class="container hero-content reveal">
+            <span class="badge badge-souls">DREHMAL: APOTHEΩSIS • RPG DARK FANTASY</span>
+            <h1 class="souls-heading">DARK SOULS</h1>
+            <p>Un vasto continente forjado por dioses primordiales y cicatrizado por el Cataclismo. Domina el acero, la hechicería arcana y reclama tu destino frente a horrores cósmicos.</p>
+            
+            <!-- Caja de IP Copiable -->
+            <div class="ip-box souls-ip" onclick="copyIP('souls.realmsnetwork.net', this)">
+                <span class="ip-label">IP DEL REINO:</span>
+                <code class="ip-text">jardin.servegame.com</code>
+                <button class="copy-btn"><i class="ph-bold ph-copy"></i> <span>Copiar</span></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sección de Descargas -->
+    <section id="descargas" class="section container reveal">
+        <div class="section-header">
+            <h2 class="souls-heading">Forja tu Entrada</h2>
+            <p>Este servidor utiliza un cliente modificado independiente con mecánicas de combate, animaciones y jefes personalizados.</p>
+        </div>
+
+        <div class="download-grid">
+            <!-- Tarjeta Principal: EXE -->
+            <div class="download-card featured-souls">
+                <div class="card-tag souls-tag">CLIENTE OFICIAL • INSTALACIÓN AUTOMÁTICA</div>
+                <i class="ph-duotone ph-flame card-icon"></i>
+                <h3>Dark Souls Launcher</h3>
+                <p>Ejecutable dedicado para Windows. Instala Forge, Epic Fight, Iron's Spells, Cataclysm y los recursos oficiales del reino automáticamente.</p>
+                <ul class="spec-list">
+                    <li><i class="ph-bold ph-check"></i> Versión: v2.1.0 (.exe)</li>
+                    <li><i class="ph-bold ph-check"></i> Optimizado con Distant Horizons</li>
+                    <li><i class="ph-bold ph-check"></i> Cero configuración manual</li>
+                </ul>
+                <a href="https://www.mediafire.com/file/woybvi01pgsikuv/DarkFantasiLauncher-Setup.exe/file" class="btn-primary btn-souls full-width">
+                    <i class="ph-bold ph-windows-logo"></i> Descargar Launcher (.EXE)
+                </a>
+            </div>
+
+            <!-- Tarjeta Secundaria: Pack de Mods -->
+            <div class="download-card">
+                <div class="card-tag secondary">ARCHIVOS MANUALES</div>
+                <i class="ph-duotone ph-scroll card-icon"></i>
+                <h3>Modpack Completo (.ZIP)</h3>
+                <p>Para jugadores experimentados que gestionan sus propias instancias en Prism Launcher o CurseForge.</p>
+                <ul class="spec-list">
+                    <li><i class="ph-bold ph-check"></i> Requiere Forge 1.20.1</li>
+                    <li><i class="ph-bold ph-check"></i> Incluye configuraciones de combate</li>
+                    <li><i class="ph-bold ph-check"></i> Formato .ZIP comprimido</li>
+                </ul>
+                <a href="https://tu-servidor-descargas.com/DarkSouls-Mods.zip" class="btn-glass full-width">
+                    <i class="ph-bold ph-file-zip"></i> Descargar Mods (.ZIP)
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Lore Interactivo: DREHMAL: APOTHEOSIS -->
+    <section id="lore" class="section container reveal">
+        <div class="section-header">
+            <h2 class="souls-heading">Crónicas de Drehmal: Apotheosis</h2>
+            <p>Explora los archivos antiguos del continente antes de aventurarte en sus tierras desoladas.</p>
+        </div>
+
+        <!-- Selector de Capítulos de Lore (Pestañas Interactivas) -->
+        <div class="lore-container">
+            <div class="lore-sidebar">
+                <button class="lore-tab active" onclick="openLore(event, 'lore-origen')">
+                    <span class="lore-roman">I</span>
+                    <div>
+                        <strong>El Mito de la Creación</strong>
+                        <small>Drehmal y los Aspectos</small>
+                    </div>
+                </button>
+                <button class="lore-tab" onclick="openLore(event, 'lore-cataclismo')">
+                    <span class="lore-roman">II</span>
+                    <div>
+                        <strong>La Era del Cataclismo</strong>
+                        <small>La fractura del mundo</small>
+                    </div>
+                </button>
+                <button class="lore-tab" onclick="openLore(event, 'lore-apoteosis')">
+                    <span class="lore-roman">III</span>
+                    <div>
+                        <strong>El Sendero de la Apoteosis</strong>
+                        <small>Ascensión y Condena</small>
+                    </div>
+                </button>
+                <button class="lore-tab" onclick="openLore(event, 'lore-regiones')">
+                    <span class="lore-roman">IV</span>
+                    <div>
+                        <strong>Tierras y Bastiones</strong>
+                        <small>Geografía del continente</small>
+                    </div>
+                </button>
+            </div>
+
+            <div class="lore-viewer">
+                <!-- Capítulo 1 -->
+                <div id="lore-origen" class="lore-content active">
+                    <span class="lore-chapter-tag">ARCHIVO I • COSMOLOGÍA</span>
+                    <h3 class="souls-heading">El Nacimiento de Drehmal</h3>
+                    <p>En el principio solo existía el vacío primordial, hasta que <strong>Drehmal</strong>, la entidad creadora, tejió la materia y dio forma al continente. Para mantener el equilibrio de la existencia, nacieron los <strong>Aspectos</strong>: deidades encarnadas que gobernaban fuerzas fundamentales como la vida, la muerte, el tiempo, la entropía y el cosmos.</p>
+                    <p>Durante milenios, los mortales prosperaron bajo la sombra de estos titanes, levantando imperios ciclópeos y forjando reliquias imbuídas con esencia divina. Sin embargo, la ambición por comprender el origen de los dioses sembró la semilla de la ruina.</p>
+                    <blockquote class="lore-quote">
+                        "Todo lo que nace de la luz proyecta una sombra; y en Drehmal, las sombras aprendieron a sangrar."
+                    </blockquote>
+                </div>
+
+                <!-- Capítulo 2 -->
+                <div id="lore-cataclismo" class="lore-content">
+                    <span class="lore-chapter-tag">ARCHIVO II • LA CAÍDA</span>
+                    <h3 class="souls-heading">El Cataclismo Silencioso</h3>
+                    <p>Nadie recuerda con exactitud qué desató la ruptura, pero los cronistas concuerdan en que el cielo se rasgó y el <strong>Cataclismo</strong> consumió las capitales antiguas en una sola noche. Las fronteras entre planos se debilitaron, permitiendo que abominaciones abisales y entidades corruptas se filtraran en el mundo físico.</p>
+                    <p>Los Aspectos cayeron en el silencio o fueron corrompidos por la misma plaga que juraron contener. Las grandes torres de teletransporte quedaron latentes, esperando a un portador capaz de reactivar la red antigua.</p>
+                    <blockquote class="lore-quote">
+                        "Las ciudades no cayeron por el acero enemigo, sino por el peso de una verdad que la mente mortal no debía soportar."
+                    </blockquote>
+                </div>
+
+                <!-- Capítulo 3 -->
+                <div id="lore-apoteosis" class="lore-content">
+                    <span class="lore-chapter-tag">ARCHIVO III • EL PROPÓSITO</span>
+                    <h3 class="souls-heading">Apoteosis: Trascender o Perecer</h3>
+                    <p>En este mundo agonizante, los viajeros que sobreviven a la muerte son marcados por el ciclo de la <strong>Apoteosis</strong>: la posibilidad de absorber los fragmentos de poder de los antiguos señores caídos para reescribir el destino del continente.</p>
+                    <p>Cada jefe derrotado y cada santuario descubierto revela piezas de un rompecabezas cósmico. ¿Restaurarás el orden antiguo de Drehmal, o reclamarás el trono vacío para iniciar una nueva era de oscuridad?</p>
+                    <blockquote class="lore-quote">
+                        "La Apoteosis no es un regalo de los dioses; es un robo perpetrado contra la eternidad."
+                    </blockquote>
+                </div>
+
+                <!-- Capítulo 4 -->
+                <div id="lore-regiones" class="lore-content">
+                    <span class="lore-chapter-tag">ARCHIVO IV • CARTOGRAFÍA</span>
+                    <h3 class="souls-heading">Regiones del Continente</h3>
+                    <p>El mapa de Drehmal abarca miles de bloques hechos a mano con biomas únicos, ruinas subterráneas y fortalezas colosales:</p>
+                    <ul class="lore-list">
+                        <li><strong>Praderas de Avsohm:</strong> Tierras centrales marcadas por ruinas imperiales y torres olvidadas.</li>
+                        <li><strong>Desiertos de Sahd:</strong> Dunas carmesí donde yacen templos enterrados y guardianes de piedra.</li>
+                        <li><strong>Cumbres de Mt. Yavhlix:</strong> Picos helados donde el velo con el plano astral es más delgado.</li>
+                        <li><strong>El Abismo Terminus:</strong> La cicatriz final del mundo, hogar de los horrores más antiguos.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pilares de Jugabilidad -->
+    <section id="mecanicas" class="section container reveal">
+        <div class="section-header">
+            <h2 class="souls-heading">Sistemas del Reino</h2>
+            <p>Un combate renovado donde cada golpe, esquiva y hechizo cuenta.</p>
+        </div>
+
+        <div class="cards-grid">
+            <div class="info-card souls-card">
+                <i class="ph-duotone ph-sword souls-feature-icon"></i>
+                <h3>Combate Táctico (Epic Fight)</h3>
+                <p>Animaciones de armas pesadas y ligeras, esquivas direccionales, parries y gestión de resistencia. Olvídate del spam de clics tradicional.</p>
+            </div>
+            <div class="info-card souls-card">
+                <i class="ph-duotone ph-sparkle souls-feature-icon"></i>
+                <h3>Grimorios & Hechicería</h3>
+                <p>Descubre pergaminos antiguos, fabrica báculos y domina escuelas de magia elemental, nigromancia y hechizos arcanos de alto impacto.</p>
+            </div>
+            <div class="info-card souls-card">
+                <i class="ph-duotone ph-skull souls-feature-icon"></i>
+                <h3>Jefes Colosales</h3>
+                <p>Enfréntate a entidades con múltiples fases, patrones de ataque complejos y recompensas únicas para forjar armaduras legendarias.</p>
+            </div>
+        </div>
+
+        <!-- Banner Discord Dark Souls -->
+        <div class="discord-panel-souls" style="margin-top: 3rem;">
+            <div>
+                <h3 class="souls-heading"><i class="ph-fill ph-discord-logo"></i> Pacto del Discord</h3>
+                <p>Busca aliados para incursiones de jefes, consulta mapas de Lore y recibe soporte técnico del launcher.</p>
+            </div>
+            <a href="https://discord.gg/HkpaSVG3Dk" target="_blank" class="btn-primary btn-souls">
+                Unirse al Discord
+            </a>
+        </div>
+    </section>
+
+    <footer class="subpage-footer">
+        <p>Dark Souls Server • Basado en el universo de Drehmal: Apotheosis • Realms Network.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

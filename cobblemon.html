@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌿</text></svg>">
+    <title>Jardín Pokémon | Servidor Cobblemon</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="theme-cobblemon">
+
+    <!-- Navegación -->
+    <nav class="subpage-nav">
+        <a href="index.html" class="nav-back">
+            <i class="ph-bold ph-arrow-left"></i>
+            <span>Volver al Inicio</span>
+        </a>
+        <div class="nav-links">
+            <a href="#descargas">Descargas</a>
+            <a href="#guia">Guía Pokémon</a>
+            <a href="#reglas">Info & Comandos</a>
+            <a href="darksouls.html" class="switch-world-btn">Ir a Dark Souls <i class="ph-bold ph-swap"></i></a>
+        </div>
+    </nav>
+
+    <!-- Hero Banner -->
+    <header class="hero-subpage" style="background-image: url('https://minecrafthub.b-cdn.net/media/resources/mods/cobblemon/cover/cobblemon-cover-1166x602.webp');">
+        <div class="hero-overlay-cobble"></div>
+        <div class="container hero-content reveal">
+            <span class="badge badge-cobble">SERVIDOR OFICIAL COBBLEMON</span>
+            <h1>JARDÍN POKÉMON</h1>
+            <p>Un mundo abierto donde la supervivencia de Minecraft se fusiona con la aventura Pokémon. Sin límites de exploración, monturas, combates competitivos y economía de jugadores.</p>
+            
+            <!-- Caja de IP Copiable -->
+            <div class="ip-box" onclick="copyIP('play.jardinpokemon.net', this)">
+                <span class="ip-label">IP DEL SERVIDOR:</span>
+                <code class="ip-text">jardin.servegame.com</code>
+                <button class="copy-btn"><i class="ph-bold ph-copy"></i> <span>Copiar</span></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sección de Descargas -->
+    <section id="descargas" class="section container reveal">
+        <div class="section-header">
+            <h2>Centro de Descargas</h2>
+            <p>Nuestro launcher oficial configura automáticamente Fabric, los mods, shaders y texturas.</p>
+        </div>
+
+        <div class="download-grid">
+            <!-- Tarjeta Principal: EXE -->
+            <div class="download-card featured-cobble">
+                <div class="card-tag">RECOMENDADO • TODO EN UNO</div>
+                <i class="ph-duotone ph-rocket-launch card-icon"></i>
+                <h3>Jardín Pokémon Launcher</h3>
+                <p>Ejecutable oficial para Windows. Descarga, actualiza y sincroniza todos los mods del servidor con un solo clic.</p>
+                <ul class="spec-list">
+                    <li><i class="ph-bold ph-check"></i> Versión: v4.0.0 (.exe)</li>
+                    <li><i class="ph-bold ph-check"></i> Incluye Java y Modpack completo</li>
+                    <li><i class="ph-bold ph-check"></i> Actualizaciones automáticas</li>
+                </ul>
+                <a href="https://www.mediafire.com/file/49irrttr57nun0o/JardinPokemonLauncher-Setup.exe/file" class="btn-primary btn-cobble full-width">
+                    <i class="ph-bold ph-windows-logo"></i> Descargar Launcher (.EXE)
+                </a>
+            </div>
+
+            <!-- Tarjeta Secundaria: Pack de Mods -->
+            <div class="download-card">
+                <div class="card-tag secondary">INSTALACIÓN MANUAL</div>
+                <i class="ph-duotone ph-folder-zip card-icon"></i>
+                <h3>Pack de Mods (.ZIP)</h3>
+                <p>¿Prefieres usar Prism Launcher, CurseForge o Modrinth? Descarga la carpeta de mods y config lista para importar.</p>
+                <ul class="spec-list">
+                    <li><i class="ph-bold ph-check"></i> Requiere Fabric 1.21.1</li>
+                    <li><i class="ph-bold ph-check"></i> Incluye Resource Packs oficiales</li>
+                    <li><i class="ph-bold ph-check"></i> Formato .ZIP comprimido</li>
+                </ul>
+                <a href="http://209.126.13.27/pack/client-mods-final.zip" class="btn-glass full-width">
+                    <i class="ph-bold ph-file-zip"></i> Descargar Mods (.ZIP)
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Interactiva: Poké-Guía & Datos -->
+    <section id="guia" class="section container reveal">
+        <div class="section-header">
+            <h2>Enciclopedia del Entrenador</h2>
+            <p>Información esencial sobre especies destacadas, mecánicas de mundo abierto y crianza.</p>
+        </div>
+
+        <!-- Filtros Interactivos -->
+        <div class="filter-tabs" data-target="poke-grid">
+            <button class="tab-btn active" data-filter="all">Todo</button>
+            <button class="tab-btn" data-filter="iniciales">Iniciales & Favoritos</button>
+            <button class="tab-btn" data-filter="mecanicas">Mecánicas del Server</button>
+        </div>
+
+        <div class="cards-grid" id="poke-grid">
+            <!-- Card 1 -->
+            <div class="info-card" data-category="iniciales">
+                <div class="card-top">
+                    <span class="type-badge type-grass">PLANTA / SINIESTRO</span>
+                    <span class="dex-num">#0908</span>
+                </div>
+                <h3>Meowscarada</h3>
+                <p>Uno de los iniciales favoritos por su altísima velocidad y su movimiento característico <em>Truco Floral</em>, que nunca falla y siempre asesta golpe crítico.</p>
+                <div class="card-meta"><span>Bioma: Bosques Florales</span></div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="info-card" data-category="iniciales">
+                <div class="card-top">
+                    <span class="type-badge type-fire">FUEGO / DRAGÓN</span>
+                    <span class="dex-num">#0006</span>
+                </div>
+                <h3>Charizard</h3>
+                <p>Ideal como montura aérea para explorar las cordilleras del mundo abierto. Excelente atacante especial con acceso a Megaevolución en eventos.</p>
+                <div class="card-meta"><span>Bioma: Colinas Extremas</span></div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="info-card" data-category="iniciales">
+                <div class="card-top">
+                    <span class="type-badge type-water">AGUA / SINIESTRO</span>
+                    <span class="dex-num">#0658</span>
+                </div>
+                <h3>Greninja</h3>
+                <p>Un ninja veloz capaz de adaptarse a cualquier combate competitivo gracias a su habilidad Mutatipo y su cobertura de ataques.</p>
+                <div class="card-meta"><span>Bioma: Pantanos y Ríos</span></div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="info-card" data-category="mecanicas">
+                <div class="card-top">
+                    <span class="type-badge type-special">SISTEMA</span>
+                    <span class="dex-num">MOUNT</span>
+                </div>
+                <h3>Monturas Pokémon</h3>
+                <p>Puedes montar tus Pokémon terrestres, acuáticos y voladores directamente en el mundo sin necesidad de monturas externas. Pulsa clic derecho sobre tu compañero.</p>
+                <div class="card-meta"><span>Requisito: Nivel 25+</span></div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="info-card" data-category="mecanicas">
+                <div class="card-top">
+                    <span class="type-badge type-special">ECONOMÍA</span>
+                    <span class="dex-num">GTS</span>
+                </div>
+                <h3>Intercambio Global (GTS)</h3>
+                <p>Compra y vende Pokémon competitivos, objetos evolutivos y Pokéballs especiales con otros jugadores en tiempo real desde cualquier lugar.</p>
+                <div class="card-meta"><span>Comando: /gts</span></div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="info-card" data-category="mecanicas">
+                <div class="card-top">
+                    <span class="type-badge type-special">EVENTOS</span>
+                    <span class="dex-num">SHINY</span>
+                </div>
+                <h3>Apariciones Alfa & Shiny</h3>
+                <p>Cada cierto tiempo aparecen Pokémon Alfa de tamaño colosal y alta probabilidad Shiny anunciados en el chat global. ¡Prepárate con Ultra Balls!</p>
+                <div class="card-meta"><span>Frecuencia: Cada 45 min</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Comandos y Discord -->
+    <section id="reglas" class="section container reveal">
+        <div class="split-info-box">
+            <div class="commands-panel">
+                <h3><i class="ph-bold ph-terminal-window"></i> Comandos Esenciales</h3>
+                <ul class="command-list">
+                    <li><code>/pc</code> <span>Abre tu caja de almacenamiento Pokémon desde cualquier sitio.</span></li>
+                    <li><code>/heal</code> <span>Cura a todo tu equipo Pokémon (tiempo de reutilización 5 min).</span></li>
+                    <li><code>/sethome [nombre]</code> <span>Guarda la ubicación de tu base o granja de bonguris.</span></li>
+                    <li><code>/tpa [jugador]</code> <span>Envía solicitud de teletransporte a un amigo.</span></li>
+                    <li><code>/pokedex</code> <span>Revisa tu progreso de captura y recompensas por hitos.</span></li>
+                </ul>
+            </div>
+
+            <div class="discord-panel-cobble">
+                <i class="ph-fill ph-discord-logo discord-big-icon"></i>
+                <h3>Comunidad Jardín Pokémon</h3>
+                <p>Enterate de torneos de gimnasio, intercambios, reportes de bugs y anuncios de nuevas actualizaciones en nuestro servidor oficial de Discord.</p>
+                <a href="https://discord.gg/HkpaSVG3Dk" target="_blank" class="btn-primary btn-cobble">
+                    Unirse al Discord Oficial
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="subpage-footer">
+        <p>Jardín Pokémon • Parte de Realms Network • No afiliado con Mojang o Nintendo.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚔️</text></svg>">
+    <title>Lumi Server | MC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Outfit:wght@300;500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="home-scroll-body">
+
+    <!-- Navbar Flotante Estilo Apple Glass -->
+    <header class="floating-nav">
+        <div class="nav-brand">
+            <i class="ph-fill ph-cube-transparent"></i>
+            <span>LUMI SERVERS</span>
+        </div>
+        <div class="nav-actions">
+            <a href="#rotacion" class="nav-pill-link">Ciclo Semanal</a>
+            <a href="#lumi-org" class="nav-pill-link">Ecosistema Lumi</a>
+            <a href="https://discord.gg/HkpaSVG3Dk" target="_blank" class="btn-discord">
+                <i class="ph-fill ph-discord-logo"></i>
+                <span>Únete al Discord</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Contenedor Split-Screen Interactivo -->
+    <main class="split-container" id="splitContainer">
+        <!-- LADO IZQUIERDO: JARDÍN POKÉMON -->
+        <section class="split-pane pane-cobblemon">
+            <div class="pane-bg" style="background-image: url('https://primagames.com/wp-content/uploads/2023/10/prima-cobblemon-controls-play.jpg');"></div>
+            <div class="pane-overlay"></div>
+            <canvas id="particles-cobblemon" class="particle-canvas"></canvas>
+
+            <div class="pane-content">
+                <div class="pane-top-meta">
+                    <span class="badge badge-cobble">FABRIC 1.21.1 • MUNDO ABIERTO</span>
+                    <span class="schedule-chip" id="badge-schedule-cobble">LUN – MIÉ</span>
+                </div>
+                <h1 class="title-cobble">JARDÍN POKÉMON</h1>
+                <p class="subtitle">Explora, captura, entrena y desafía gimnasios en un mundo vivo sin límites. Todo automatizado con nuestro launcher oficial.</p>
+                
+                <div class="pane-buttons">
+                    <a href="cobblemon.html" class="btn-primary btn-cobble">
+                        <span>Explorar Servidor</span>
+                        <i class="ph-bold ph-arrow-right"></i>
+                    </a>
+                    <a href="cobblemon.html#descargas" class="btn-glass">
+                        <i class="ph-bold ph-download-simple"></i>
+                        <span>Descargar Launcher</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- LADO DERECHO: DARK SOULS (DREHMAL: APOTHEOSIS) -->
+        <section class="split-pane pane-darksouls">
+            <div class="pane-bg" style="background-image: url('https://i.ytimg.com/vi/5SwTuNx3tso/maxresdefault.jpg');"></div>
+            <div class="pane-overlay"></div>
+            <canvas id="particles-embers" class="particle-canvas"></canvas>
+
+            <div class="pane-content">
+                <div class="pane-top-meta">
+                    <span class="badge badge-souls">FORGE 1.20.1 • DREHMAL: APOTHEΩSIS</span>
+                    <span class="schedule-chip" id="badge-schedule-souls">JUE – DOM</span>
+                </div>
+                <h1 class="title-souls">DARK SOULS</h1>
+                <p class="subtitle">Adéntrate en el continente fracturado de Drehmal. Combate táctico implacable, magia arcana, jefes colosales y el mito de la Apoteosis.</p>
+                
+                <div class="pane-buttons">
+                    <a href="darksouls.html" class="btn-primary btn-souls">
+                        <span>Entrar al Abismo</span>
+                        <i class="ph-bold ph-sword"></i>
+                    </a>
+                    <a href="darksouls.html#descargas" class="btn-glass">
+                        <i class="ph-bold ph-download-simple"></i>
+                        <span>Descargar Launcher</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =================================================================
+         SECCIÓN 1: CICLO SEMANAL INTERACTIVO (ESTILO TIMELINE DJI / APPLE)
+         ================================================================= -->
+    <section id="rotacion" class="cinematic-section reveal">
+        <div class="ambient-glow glow-emerald"></div>
+        <div class="ambient-glow glow-crimson"></div>
+
+        <div class="container">
+            <div class="editorial-header">
+                <span class="eyebrow-text">ARQUITECTURA DE ROTACIÓN</span>
+                <h2 class="display-headline">Dos mundos.<br><span class="text-gradient-silver">Un ritmo semanal perfecto.</span></h2>
+                <p class="lead-copy" id="rotationStatusText">Sincronizando calendario del servidor...</p>
+            </div>
+
+            <!-- Barra Visual de 7 Días (Píldora Continua) -->
+            <div class="week-timeline" id="weekTimeline">
+                <div class="day-node" data-day="1" data-realm="cobble">
+                    <span class="day-abbr">LUN</span>
+                    <span class="day-realm">Pokémon</span>
+                </div>
+                <div class="day-node" data-day="2" data-realm="cobble">
+                    <span class="day-abbr">MAR</span>
+                    <span class="day-realm">Pokémon</span>
+                </div>
+                <div class="day-node" data-day="3" data-realm="cobble">
+                    <span class="day-abbr">MIÉ</span>
+                    <span class="day-realm">Pokémon</span>
+                </div>
+                <div class="timeline-divider"></div>
+                <div class="day-node" data-day="4" data-realm="souls">
+                    <span class="day-abbr">JUE</span>
+                    <span class="day-realm">Dark Souls</span>
+                </div>
+                <div class="day-node" data-day="5" data-realm="souls">
+                    <span class="day-abbr">VIE</span>
+                    <span class="day-realm">Dark Souls</span>
+                </div>
+                <div class="day-node" data-day="6" data-realm="souls">
+                    <span class="day-abbr">SÁB</span>
+                    <span class="day-realm">Dark Souls</span>
+                </div>
+                <div class="day-node" data-day="0" data-realm="souls">
+                    <span class="day-abbr">DOM</span>
+                    <span class="day-realm">Dark Souls</span>
+                </div>
+            </div>
+
+            <!-- Comparativa Sin Cajas Cuadradas: Franjas Abiertas con Spotlight -->
+            <div class="realm-showcase-split">
+                <div class="realm-stage stage-cobble spotlight-surface" id="rotCardCobblemon">
+                    <div class="stage-meta">
+                        <span class="stage-period">LUNES — MIÉRCOLES</span>
+                        <span class="stage-pill" id="stateTagCobblemon">TURNO MULTI</span>
+                    </div>
+                    <h3>Jardín Pokémon</h3>
+                    <p>El servidor multijugador abre de lunes a miércoles para exploración cooperativa, gimnasios e intercambios. Cuando el multijugador descansa, <strong>tu mundo Singleplayer sigue disponible 24/7</strong>.</p>
+                    <div class="stage-footer">
+                        <span class="sp-badge"><i class="ph-fill ph-infinity"></i> Singleplayer siempre abierto</span>
+                        <a href="cobblemon.html" class="apple-link cobble-accent-link">Explorar reino <i class="ph-bold ph-caret-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="realm-stage stage-souls spotlight-surface" id="rotCardDarkSouls">
+                    <div class="stage-meta">
+                        <span class="stage-period">JUEVES — DOMINGO</span>
+                        <span class="stage-pill" id="stateTagDarkSouls">TURNO MULTI</span>
+                    </div>
+                    <h3>Dark Souls: Drehmal</h3>
+                    <p>De jueves a domingo se abren las puertas del multijugador para enfrentar jefes y recorrer Drehmal en compañía. Fuera de turno, <strong>puedes jugar Singleplayer cuando quieras</strong> desde tu launcher.</p>
+                    <div class="stage-footer">
+                        <span class="sp-badge"><i class="ph-fill ph-infinity"></i> Singleplayer siempre abierto</span>
+                        <a href="darksouls.html" class="apple-link souls-accent-link">Descubrir lore <i class="ph-bold ph-caret-right"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Nota flotante minimalista tipo Apple Spec -->
+            <div class="spec-callout">
+                <i class="ph-duotone ph-sparkle"></i>
+                <span>La rotación regula únicamente la conexión <strong>Multiplayer</strong>. Ejecuta tu <code>.exe</code> en cualquier momento para jugar en solitario sin límites.</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================================================================
+         SECCIÓN 2: ECOSISTEMA LUMI (SHOWCASE EDITORIAL TIPO APPLE PRO)
+         ================================================================= -->
+    <section id="lumi-org" class="cinematic-section lumi-showcase-section reveal">
+        <div class="ambient-glow glow-indigo"></div>
+
+        <div class="container">
+            <div class="editorial-header">
+                <span class="eyebrow-text">© 2025 LUMIBOT PROJECT</span>
+                <h2 class="display-headline">Diseñado por <span class="text-gradient-lumi">Lumi.</span></h2>
+                <p class="lead-copy">Lumi es un conjunto de programas, aplicaciones y servicios proveídos por la compañía <strong>© 2025 LumiBot Project</strong>, creados para conectar comunidades, automatizar experiencias y potenciar cada servidor.</p>
+            </div>
+
+            <!-- Flujo Horizontal Limpio (Sin cuadrículas encerradas) -->
+            <div class="lumi-capabilities">
+                <div class="capability-item spotlight-surface">
+                    <div class="cap-icon"><i class="ph-duotone ph-terminal-window"></i></div>
+                    <h4>Programas & Launchers</h4>
+                    <p>Ejecutables nativos que sincronizan mods, configuraciones y recursos al instante sin intervención técnica.</p>
+                </div>
+
+                <div class="capability-item spotlight-surface">
+                    <div class="cap-icon"><i class="ph-duotone ph-cpu"></i></div>
+                    <h4>Aplicaciones & Bots</h4>
+                    <p>Herramientas inteligentes lideradas por nuestro bot multipropósito para gestionar comunidades en Discord.</p>
+                </div>
+
+                <div class="capability-item spotlight-surface">
+                    <div class="cap-icon"><i class="ph-duotone ph-planet"></i></div>
+                    <h4>Servicios Conectados</h4>
+                    <p>Infraestructura dedicada para mundos persistentes, soporte continuo y plataformas web integradas.</p>
+                </div>
+            </div>
+
+            <!-- Banner Hero Horizontal de LumiBot (Estilo Producto Insignia) -->
+            <div class="lumibot-flagship spotlight-surface">
+                <div class="flagship-info">
+                    <div class="flagship-kicker">
+                        <i class="ph-fill ph-robot"></i>
+                        <span>PLATAFORMA INSIGNIA • DISCORD</span>
+                    </div>
+                    <h3>LumiBot Multipropósito</h3>
+                    <p>El asistente central del ecosistema Lumi. Moderación, utilidades, entretenimiento y automatización en un solo bot diseñado para comunidades activas.</p>
+                </div>
+
+                <div class="flagship-cta">
+                    <a href="https://lumiproject.github.io/Bot/" target="_blank" class="btn-apple-primary">
+                        <span>Visitar Web de LumiBot</span>
+                        <i class="ph-bold ph-arrow-up-right"></i>
+                    </a>
+                    <a href="https://discord.gg/HkpaSVG3Dk" target="_blank" class="btn-apple-secondary">
+                        <i class="ph-fill ph-discord-logo"></i>
+                        <span>Comunidad Discord</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Minimalista Tipo Apple -->
+    <footer class="apple-footer">
+        <div class="container apple-footer-inner">
+            <div class="footer-legal">
+                <span>© 2025 LumiBot Project. Lumi es un conjunto de programas, aplicaciones y servicios proveídos por LumiBot Project.</span>
+            </div>
+            <div class="footer-links">
+                <a href="cobblemon.html">Jardín Pokémon</a>
+                <span>|</span>
+                <a href="darksouls.html">Dark Souls</a>
+                <span>|</span>
+                <a href="https://lumiproject.github.io/Bot/" target="_blank">LumiBot Web</a>
+                <span>|</span>
+                <a href="https://discord.gg/HkpaSVG3Dk" target="_blank">Discord</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
