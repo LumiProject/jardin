@@ -18,6 +18,11 @@
     --souls-gold: #d97706;
     --souls-glow: rgba(225, 29, 72, 0.4);
 
+    /* Paleta El Jardín de Artemis (Multiplataforma) */
+    --jardin-primary: #06b6d4;
+    --jardin-accent: #67e8f9;
+    --jardin-glow: rgba(6, 182, 212, 0.4);
+
     --font-sans: 'Plus Jakarta Sans', sans-serif;
     --font-display: 'Outfit', sans-serif;
     --font-souls: 'Cinzel', serif;
@@ -106,6 +111,11 @@ body {
     background: rgba(255, 255, 255, 0.12);
 }
 
+.nav-pill-cyan {
+    border-color: rgba(34, 211, 238, 0.35);
+    color: #a5f3fc;
+}
+
 .btn-discord {
     display: inline-flex;
     align-items: center;
@@ -161,6 +171,42 @@ body {
     flex: 1.45;
 }
 
+/* Split de 3 columnas visibles */
+.triple-split .split-pane {
+    padding: 2rem;
+}
+
+.triple-split .pane-content {
+    max-width: 420px;
+}
+
+.triple-split .title-cobble,
+.triple-split .title-souls,
+.title-jardin {
+    font-size: clamp(1.85rem, 2.7vw, 2.9rem);
+}
+
+.title-jardin {
+    font-family: var(--font-display);
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    margin: 0.8rem 0;
+    text-shadow: 0 4px 25px rgba(0, 0, 0, 0.65);
+}
+
+.triple-split .subtitle {
+    font-size: 0.94rem;
+    margin-bottom: 1.5rem;
+}
+
+.triple-split:hover .split-pane {
+    flex: 0.72;
+}
+
+.triple-split .split-pane:hover {
+    flex: 1.56;
+}
+
 .pane-bg {
     position: absolute;
     inset: 0;
@@ -187,8 +233,15 @@ body {
     background: linear-gradient(180deg, rgba(9, 10, 15, 0.28) 0%, rgba(9, 10, 15, 0.75) 100%);
 }
 
-.pane-darksouls {
+.pane-darksouls,
+.pane-jardin {
     border-left: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.pane-jardin .pane-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(8, 22, 32, 0.35) 0%, rgba(5, 10, 18, 0.82) 100%);
 }
 
 .particle-canvas {
@@ -297,6 +350,12 @@ body {
     color: #fda4af;
 }
 
+.badge-cyan {
+    background: rgba(6, 182, 212, 0.2);
+    border: 1px solid var(--jardin-primary);
+    color: var(--jardin-accent);
+}
+
 .btn-primary,
 .btn-glass {
     display: inline-flex;
@@ -333,6 +392,40 @@ body {
 .btn-souls:hover {
     transform: translateY(-2px);
     box-shadow: 0 8px 30px rgba(225, 29, 72, 0.65);
+}
+
+.btn-cyan,
+.btn-apple-cyan {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+    background: linear-gradient(135deg, #06b6d4, #0284c7);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    box-shadow: 0 4px 20px var(--jardin-glow);
+    transition: all 0.25s ease;
+    cursor: pointer;
+    border: none;
+}
+
+.btn-cyan {
+    padding: 0.85rem 1.6rem;
+    border-radius: 12px;
+    font-size: 0.95rem;
+}
+
+.btn-apple-cyan {
+    padding: 0.9rem 1.6rem;
+    border-radius: 999px;
+    font-size: 0.92rem;
+}
+
+.btn-cyan:hover,
+.btn-apple-cyan:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(6, 182, 212, 0.55);
 }
 
 .btn-glass {
@@ -394,6 +487,16 @@ body {
     opacity: 0.15;
 }
 
+.glow-cyan {
+    top: 15%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 620px;
+    height: 360px;
+    background: #06b6d4;
+    opacity: 0.14;
+}
+
 .cinematic-section .container {
     position: relative;
     z-index: 2;
@@ -432,6 +535,12 @@ body {
 
 .text-gradient-lumi {
     background: linear-gradient(135deg, #a5b4fc 0%, #6366f1 50%, #38bdf8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-cyan {
+    background: linear-gradient(135deg, #67e8f9 0%, #06b6d4 50%, #38bdf8 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
@@ -687,7 +796,7 @@ body {
     border-radius: 6px;
 }
 
-/* Sección Lumi */
+/* Sección Lumi y Tarjetas de Capacidades */
 .lumi-capabilities {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -710,6 +819,11 @@ body {
     color: #a5b4fc;
     background: rgba(99, 102, 241, 0.14);
     margin-bottom: 1.1rem;
+}
+
+.cap-icon.cyan-icon {
+    color: #67e8f9;
+    background: rgba(6, 182, 212, 0.15);
 }
 
 .capability-item h4 {
@@ -752,6 +866,10 @@ body {
     letter-spacing: 1.5px;
     color: #a5b4fc;
     margin-bottom: 0.6rem;
+}
+
+.flagship-kicker.cyan-kicker {
+    color: #67e8f9;
 }
 
 .flagship-info h3 {
@@ -809,6 +927,43 @@ body {
     background: rgba(255, 255, 255, 0.14);
 }
 
+.ally-specs-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 0.5rem;
+}
+
+.ally-spec-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    padding: 0.55rem 0.9rem;
+    border-radius: 14px;
+    background: rgba(5, 6, 9, 0.65);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    cursor: pointer;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.ally-spec-chip:hover {
+    border-color: rgba(34, 211, 238, 0.5);
+    transform: translateY(-2px);
+}
+
+.spec-kicker {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    color: #9ca3af;
+}
+
+.ally-spec-chip code {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #67e8f9;
+}
+
 .apple-footer {
     border-top: 1px solid rgba(255, 255, 255, 0.06);
     padding: 1.8rem 0;
@@ -842,7 +997,7 @@ body {
 }
 
 /* =========================================
-   SUBPÁGINAS (COBBLEMON & DARK SOULS)
+   SUBPÁGINAS (COBBLEMON, DARK SOULS & JARDÍN)
    ========================================= */
 .subpage-nav {
     position: sticky;
@@ -1366,10 +1521,11 @@ body {
         flex-direction: column;
     }
     .split-pane {
-        min-height: 85vh;
+        min-height: 80vh;
         flex: none !important;
     }
-    .pane-darksouls {
+    .pane-darksouls,
+    .pane-jardin {
         border-left: none;
         border-top: 1px solid rgba(255, 255, 255, 0.15);
     }
